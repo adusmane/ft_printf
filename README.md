@@ -47,5 +47,3 @@ The implementation uses the format string itself as its input sequence and a `va
 - [printf(3) manual](https://man7.org/linux/man-pages/man3/printf.3.html) for standard formatted-output behavior.
 - [C `stdarg.h` reference](https://en.cppreference.com/w/c/variadic) for variadic argument handling.
 - The 42 `ft_printf` subject for project requirements and mandatory conversions.
-
-AI assistance was used to review the supplied project brief and prepare this README and repository setup. The existing C implementation was not generated or changed as part of that assistance.
